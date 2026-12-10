@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neel Kamal | Jaipur Blue Pottery</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Sticky Navbar -->
+    <nav class="navbar">
+        <div class="logo" onclick="navigateTo('home')">Neel Kamal</div>
+        <ul class="nav-links">
+            <li><a href="#" onclick="navigateTo('home')">Home</a></li>
+            <li><a href="#" onclick="navigateTo('shop')">Shop</a></li>
+            <li><a href="#" onclick="navigateTo('story')">Our Story</a></li>
+            <li><a href="#" onclick="navigateTo('workshops')">Workshops</a></li>
+            <li><a href="#" onclick="navigateTo('custom')">Custom Orders</a></li>
+            <li><a href="#" onclick="navigateTo('contact')">Contact</a></li>
+        </ul>
+        <div class="cart-icon" onclick="toggleCart()">
+            🛒 Cart (<span id="cart-count">0</span>)
+        </div>
+    </nav>
+
+    <!-- Cart Sidebar -->
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button onclick="toggleCart()">✖</button>
+        </div>
+        <div id="cart-items"></div>
+        <div class="cart-footer">
+            <h4>Total: ₹<span id="cart-total">0</span></h4>
+            <button class="btn-primary">Checkout</button>
+        </div>
+    </div>
+
+    <main id="main-content">
+        <!-- PAGE 1: HOME -->
+        <section id="home" class="page active">
+            <div class="hero" style="background-image: linear-gradient(rgba(27, 58, 138, 0.6), rgba(27, 58, 138, 0.6)), url('images (6).jpeg');"> <!--[cite: 2] -->
+                <div class="hero-content">
+                    <h1>Where Blue Blooms on White Clay</h1>
+                    <p>400+ years of royal Jaipur heritage, handcrafted for your home.</p>
+                    <div class="hero-btns">
+                        <button class="btn-primary" onclick="navigateTo('shop')">Shop Collection</button>
+                        <button class="btn-secondary" onclick="navigateTo('workshops')">Book Workshop</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="trust-strip">
+                <span>
